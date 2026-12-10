@@ -1,0 +1,1410 @@
+{
+ "promptVersion": 1,
+ "judgeModel": "gemini-3.5-flash",
+ "summaries": [
+  {
+   "model": "gemini:gemini-3.5-flash-lite",
+   "seconds": 26.423,
+   "passedChecks": "100/100",
+   "neededRetry": 1,
+   "failReasons": {},
+   "passByTag": {
+    "link": "39/39",
+    "code": "41/41",
+    "format": "21/21",
+    "long": "18/18"
+   },
+   "judged": 20,
+   "meaning": 5,
+   "natural": 4.85,
+   "urban": 4.85,
+   "worst": [
+    "#42 Stiff formal Hindi word 'prapt' used.",
+    "#44 Phrasing 'transport ki ease' is slightly literal.",
+    "#46 Typo 'jiskareference' missing space."
+   ]
+  },
+  {
+   "model": "groq:qwen/qwen3.8-27b",
+   "seconds": 73.353,
+   "passedChecks": "24/100",
+   "neededRetry": 0,
+   "failReasons": {
+    "no reply": 76
+   },
+   "passByTag": {
+    "link": "10/39",
+    "code": "10/41",
+    "format": "7/21",
+    "long": "7/18"
+   },
+   "judged": 4,
+   "meaning": 5,
+   "natural": 5,
+   "urban": 5,
+   "worst": [
+    "#59 ok",
+    "#60 ok",
+    "#61 ok"
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "name": "gemini:gemini-3.5-flash-lite",
+   "seconds": 26.423,
+   "rows": [
+    {
+     "id": 0,
+     "out": "Loops ke zariye aap kisi bhi kaam ko baar-baar aasaani aur tezi se kar sakte hain. <0>JavaScript Guide</0> ka yeh chapter JavaScript mein available alag-alag iteration statements se aapko introduce karata hai.",
+     "error": null,
+     "attempts": 1
+    },
+    {
+     "id": 1,
+     "out": "Initializing expression <0/>, agar koi ho, toh execute hoti hai. Yeh expression aam taur par ek ya ek se zyada loop counters ko initialize karti hai, lekin syntax mein aap kisi bhi complexity ki expression use kar sakte hain. Yeh expression variables bhi declare kar sakti hai.",
+     "error": null,
+     "attempts": 1
+    },
+    {
+     "id": 2,
+     "out": "Neeche diye gaye example mein, function ke andar ek <0/> statement hai jo ek scrolling list (ek <1><2/></1> element jo multiple selections allow karta hai) mein selected options ki counting karta hai.",
+     "error": null,
+     "attempts": 1
+    },
+    {
+     "id": 3,
+     "out": "Condition check hone se pehle <0/> hamesha ek baar execute hota hai. (Multiple statements ko execute karne ke liye, unhe group karne ke liye block statement (<1/>) ka use karein.)",
+     "error": null,
+     "attempts": 1
+    },
+    {
+     "id": 4,
+     "out": "Agar <0/>, <1/> ho jata hai, toh loop ke andar ka <2/> execute hona band ho jata hai aur control loop ke baad wale statement par chala jata hai.",
+     "error": null,
+     "attempts": 1
+    },
+    {
+     "id": 5,
+     "out": "Har iteration ke saath, loop <0/> ko increment karta hai aur us value ko <1/> mein add kar deta hai. Isliye, <2/> aur <3/> ki yeh values ho jati hain:",
+     "error": null,
+     "attempts": 1
+    },
+    {
+     "id": 6,
+     "out": "Ek <0><1/></0> kisi statement ko ek identifier deta hai jisse aap program mein kahin aur uska reference de sakein. Misal ke taur par, aap kisi loop ko identify karne ke liye label ka use kar sakte hain, aur phir program ko loop rokne ya apna execution continue rakhne ke liye instruct karne ke liye <2/> ya <3/> statements ka use kar sakte hain.",
+     "error": null,
+     "attempts": 1
+    },
+    {
+     "id": 7,
+     "out": "Jab aap bina label ke <0/> use karte hain, toh yeh sabse andar wale enclosing <1/>, <2/>, <3/>, ya <4/> ko turant terminate kar deta hai aur control ko agle statement par transfer kar deta hai.",
+     "error": null,
+     "attempts": 1
+    },
+    {
+     "id": 8,
+     "out": "<0><1/></0> statement ka use kisi <2/>, <3/>, <4/>, ya <5/> statement ko restart karne ke liye kiya ja sakta hai.",
+     "error": null,
+     "attempts": 1
+    },
+    {
+     "id": 9,
+     "out": "Neeche diya gaya example ek <0/> loop dikhata hai jiske andar ek <1/> statement hai jo tab execute hota hai jab <2/> ki value <3/> hoti hai. Is tarah, <4/> ki values <5/>, <6/>, <7/>, aur <8/> ho jati hain.",
+     "error": null,
+     "attempts": 1
+    },
+    {
+     "id": 10,
+     "out": "Agar <0/> ka label <1/> hota, toh program <2/> statement ke top se continue hota.",
+     "error": null,
+     "attempts": 1
+    },
+    {
+     "id": 11,
+     "out": "Isliye, arrays par iterate karte waqt numeric index ke saath traditional <0><1/></0> loop ka use karna behtar hai, kyunki agar aap Array object ko modify karte hain (jaise custom properties ya methods add karna), toh <2/> statement array elements ke alawa user-defined properties par bhi iterate karta hai.",
+     "error": null,
+     "attempts": 1
+    },
+    {
+     "id": 12,
+     "out": "Loops ke alag-alag types hote hain, lekin sabhi ka kaam basically ek hi hota hai: woh ek action ko kuch baar repeat karte hain. (Dhyaan dein ki yeh number zero bhi ho sakta hai!)",
+     "error": null,
+     "attempts": 1
+    },
+    {
+     "id": 13,
+     "out": "Alag-alag loop mechanisms loop ke start aur end points ko determine karne ke alag-alag tareeqe dete hain. Kuch aisi situations hoti hain jahan baaki loops ke mukable koi ek specific loop zyada aasani se kaam aata hai.",
+     "error": null,
+     "attempts": 1
+    },
+    {
+     "id": 14,
+     "out": "Labeled statement ka syntax kuch is tarah dikhta hai:",
+     "error": null,
+     "attempts": 1
+    },
+    {
+     "id": 15,
+     "out": "Syntax ka dusra form specified enclosing labeled statement ko terminate karta hai.",
+     "error": null,
+     "attempts": 1
+    },
+    {
+     "id": 16,
+     "out": "Neeche diya gaya function apne argument ke roop mein ek object aur us object ka naam leta hai. Uske baad yeh object ki sabhi properties par iterate karta hai aur ek string return karta hai jo property ke naam aur unki values ki list deti hai.",
+     "error": null,
+     "attempts": 1
+    },
+    {
+     "id": 17,
+     "out": "HTTP <0><1/></0> <2>client error response</2> status code yeh batata hai ki client ne diye gaye time mein bohot saare requests bhej diye hain. Client ko request rate slow karne ke liye kehne wale is mechanism ko aam taur par \"<3>rate limiting</3>\" kaha jata hai.",
+     "error": null,
+     "attempts": 1
+    },
+    {
+     "id": 18,
+     "out": "Is response mein ek <0><1/></0> header shamil ho sakta hai jo yeh batane ke liye hota hai ki client ko dobara request bhejne se pehle kitni der wait karna chahiye.",
+     "error": null,
+     "attempts": 1
+    },
+    {
+     "id": 19,
+     "out": "Rate limiting ke implementations alag-alag hote hain; restrictions server-wide ya per resource ho sakte hain. Aam taur par, rate-limiting restrictions client ke IP par based hote hain lekin users ya authorized applications ke liye specific bhi ho sakte hain agar requests authenticated hain ya unme <0>cookie</0> hai.",
+     "error": null,
+     "attempts": 1
+    },
+    {
+     "id": 20,
+     "out": "Is example mein, jab ek client per minute requests ki set threshold ko cross kar deta hai toh server-wide rate limiting active ho jati hai. Ek 429 response ek <0><1/></0> header ke sath return hota hai jo yeh batata hai ki is client ke liye requests 3600 seconds (60 minutes) ke baad dobara allow ki jayengi:",
+     "error": null,
+     "attempts": 1
+    },
+    {
+     "id": 21,
+     "out": "Ek misconfigured client dwara yeh agla request loop mein baar-baar bheja ja raha hai:",
+     "error": null,
+     "attempts": 1
+    },
+    {
+     "id": 22,
+     "out": "Ek <0>HTTP cookie</0> (jise <1>web cookie</1>, <2>Internet cookie</2>, <3>browser cookie</3>, ya sirf <4>cookie</4> bhi kaha jata hai) <5>data</5> ka ek chhota sa block hota hai jo ek <6>web server</6> dwara tab banaya jata hai jab koi <7>user</7> kisi <9>website</9> ko <8>browse</8> kar raha hota hai aur user ke computer ya dusre device par user ke <10>web browser</10> dwara rakha jata hai. Cookies us device par rakhi jati hain jiska use kisi website ko access karne ke liye kiya jata hai, aur ek session ke dauran user ke device par ek se zyada cookies rakhi ja sakti hain.",
+     "error": null,
+     "attempts": 2
+    },
+    {
+     "id": 23,
+     "out": "RFC 2965 ne ek <0/> <1>header field</1> joda, jise informally \"RFC 2965-style cookies\" kaha jaane laga, jabki original <2/> header field ke mukable jise \"Netscape-style cookies\" kaha jata tha. Halaanki, <3/> ka use bohot kam hota tha, aur ise April 2011 mein RFC 6265 mein <4>deprecated</4> kar diya gaya tha jise real world mein use hone wali cookies ke liye ek definitive specification ke taur par likha gaya tha. Koi bhi modern browser <5/> header field ko recognize nahi karta hai.",
+     "error": null,
+     "attempts": 1
+    },
+    {
+     "id": 24,
+     "out": "Chrome, Firefox, aur Edge ne Same-site cookies ko support karna shuru kar diya. Rollout ki key existing cookies ka treatment hai bina SameSite attribute define kiye hue, Chrome un existing cookies ko aise treat kar raha hai jaise SameSite=None ho, isse sabhi website/applications pehle ki tarah chalte rahenge. Google ka iraada February 2020 mein release hone wale Chrome 80 mein us default ko <0/> mein badalne ka tha, lekin un applications/websites ke tootne ki sambhavna ke karan jo third-party/cross-site cookies aur <1>COVID-19</1> circumstances par depend karte hain, Google ne is change ko Chrome 84 tak postpone kar diya.",
+     "error": null,
+     "attempts": 1
+    },
+    {
+     "id": 25,
+     "out": "Kyunki session cookies mein sirf ek unique session identifier hota hai, yeh personal information ki matra ko jo ek website har user ke bare mein save kar sakti hai virtually limitless bana deta hai—website is restriction se bandhi nahi hoti ki cookie kitni badi ho sakti hai. Session cookies page load times ko behtar banane mein bhi madad karti hain, kyunki session cookie mein information ki matra choti hoti hai aur kam bandwidth ki zarurat hoti hai.",
+     "error": null,
+     "attempts": 1
+    },
+    {
+     "id": 26,
+     "out": "Ek example ke taur par, browser <0/> website ke homepage ke liye apna pehla HTTP request bhejta hai:",
+     "error": null,
+     "attempts": 1
+    },
+    {
+     "id": 27,
+     "out": "Ek name aur value ke alawa, cookies ke paas ek ya ek se zyada attributes bhi ho sakte hain. Browsers server ko bheje jane wale requests mein cookie attributes ko include nahi karte—wo sirf cookie ka name aur value bhejte hain. Cookie attributes ka use browsers yeh determine karne ke liye karte hain ki cookie ko kab delete karna hai, block karna hai ya server ko cookie bhejna hai ya nahi.",
+     "error": null,
+     "attempts": 1
+    },
+    {
+     "id": 28,
+     "out": "The <0/> and <1/> attributes do not have associated values. Rather, the presence of just their attribute names indicates that their behaviors should be enabled.",
+     "error": null,
+     "attempts": 1
+    },
+    {
+     "id": 29,
+     "out": "Privacy badhane aur advertising aur tracking companies dwara tracking kam karne ke liye zyadatar browsers third-party cookies ko block kar sakte hain, woh bhi bina sabhi sites par user ke web experience ko negatively affect kiye. Kuch sites 'cookie walls' chulati hain, jo kisi site par access ko is shart par rakhti hain ki browser mein technically, 'accept' press karke, ya dono tarike se cookies ki permission di jaye. 2020 mein, <0>European Data Protection Board</0>, jo sabhi EU data protection regulators se milkar bana hai, ne kaha tha ki cookie walls illegal hain.",
+     "error": null,
+     "attempts": 1
+    },
+    {
+     "id": 30,
+     "out": "As an example, an attacker may post a message on <0/> with the following link:",
+     "error": null,
+     "attempts": 1
+    },
+    {
+     "id": 31,
+     "out": "Waise hi, cookies un multiple users ke beech differentiate nahi karti hain jo same <0>user account</0>, computer, aur browser share karte hain.",
+     "error": null,
+     "attempts": 1
+    },
+    {
+     "id": 32,
+     "out": "Tracker ke nazariye se is approach ke do fayde hain. Pehla, tracking information ko URL ke bajaye HTTP request body mein rakhne ka matlab yeh hai ki yeh average user ko notice nahi hogi. Dusra, jab user URL copy karta hai (jaise page ko bookmark karne ke liye ya email ke through bhejne ke liye), toh session information copy nahi hoti hai.",
+     "error": null,
+     "attempts": 1
+    },
+    {
+     "id": 33,
+     "out": "For example, a website could serve a JavaScript file with code that sets a unique identifier for the user (for example, <0/>). After the user's initial visit, every time the user accesses the page, this file will be loaded from the cache instead of downloaded from the server. Thus, its content will never change.",
+     "error": null,
+     "attempts": 1
+    },
+    {
+     "id": 34,
+     "out": "Yahan se, jab bhi site ka koi naya page request kiya jayega, browser automatically cookie ko server par bhej dega. Server na sirf hamesha ki tarah page bhejta hai balki requested page ka URL, request ki date/time, aur cookie ko ek log file mein store bhi karta hai.",
+     "error": null,
+     "attempts": 1
+    },
+    {
+     "id": 35,
+     "out": "Zyadatar modern browsers cookies ko support karte hain aur user ko unhe disable karne ki permission dete hain. Yeh kuch common options hain:",
+     "error": null,
+     "attempts": 1
+    },
+    {
+     "id": 36,
+     "out": "Consent freely dene ke liye, services aur functionalities tak access ko is shart par nahi rakha jana chahiye ki user information store karne ke liye ya user ke terminal equipment mein already stored information ko access karne ke liye consent de (jise cookie walls kaha jata hai).",
+     "error": null,
+     "attempts": 1
+    },
+    {
+     "id": 37,
+     "out": "Cross-site scripting: ek cookie jo sirf server aur client ke beech exchange honi chahiye, woh kisi aur party ko bhej di jati hai.",
+     "error": null,
+     "attempts": 1
+    },
+    {
+     "id": 38,
+     "out": "Kuch operations jo cookies ka use karke kiye ja sakte hain, woh doosre mechanisms ka use karke bhi kiye ja sakte hain.",
+     "error": null,
+     "attempts": 1
+    },
+    {
+     "id": 39,
+     "out": "Git ke design goals mein speed, <0>data integrity</0>, aur <1>distributed</1>, <2>non-linear</2> workflows ka support shamil hai—alag-alag computers par chalne wali hazaaron parallel <3>branches</3>.",
+     "error": null,
+     "attempts": 1
+    },
+    {
+     "id": 40,
+     "out": "Git ka development 3 April 2005 ko shuru hua tha. Torvalds ne 6 April ko project ki announcement ki aur agle din se yeh <0>self-hosting</0> ho gaya. Multiple branches ka pehla merge 18 April ko hua. Torvalds ne apne performance goals achieve kar liye the; 29 April ko, naye-naye Git ko benchmark kiya gaya jismein Linux kernel tree ke patches 6.7 patches per second ki rate se record ho rahe the. 16 June ko, Git ne kernel 2.6.12 release ko manage kiya.",
+     "error": null,
+     "attempts": 1,
+     "judge": {
+      "meaning": 5,
+      "natural": 5,
+      "urban": 5,
+      "note": "ok"
+     }
+    },
+    {
+     "id": 41,
+     "out": "Repositories ko <0>Hypertext Transfer Protocol Secure</0> (HTTPS), <1>Hypertext Transfer Protocol</1> (HTTP), <2>File Transfer Protocol</2> (FTP), ya fir plain socket ya <3>Secure Shell</3> (ssh) ke zariye Git protocol par publish kiya ja sakta hai. Git mein ek CVS server emulation bhi hai, jo existing CVS clients aur IDE plugins ko Git repositories access karne ki permission deta hai. <4>Subversion</4> repositories ko direct git-svn ke sath use kiya ja sakta hai.",
+     "error": null,
+     "attempts": 1,
+     "judge": {
+      "meaning": 5,
+      "natural": 5,
+      "urban": 5,
+      "note": "ok"
+     }
+    },
+    {
+     "id": 42,
+     "out": "Pure project ke mukable kisi ek file ki change history ko examine karna thoda zyada costly hota hai. Kisi di gayi file ko affect karne wali changes ki history prapt karne ke liye, Git ko global history mein chalna padta hai aur phir yeh determine karna padta hai ki kya har change ne us file ko modify kiya hai. Halanki, history examine karne ka yeh method Git ko kisi bhi files ke set ke liye changes dikhane wali ek single history ko equal efficiency ke sath produce karne deta hai. Example ke liye, source tree ka ek subdirectory aur uske sath associated ek global header file ek bahut common case hai.",
+     "error": null,
+     "attempts": 1,
+     "judge": {
+      "meaning": 5,
+      "natural": 4,
+      "urban": 4,
+      "note": "Stiff formal Hindi word 'prapt' used."
+     }
+    },
+    {
+     "id": 43,
+     "out": "Git ki do <0>data structures</0> hain: ek mutable <1>index</1> (jise <2>stage</2> ya <3>cache</3> bhi kaha jata hai) jo <4>working directory</4> aur commit hone wale next revision ke baare mein information cache karta hai; aur ek <5>object database</5> jo immutable objects ko store karta hai.",
+     "error": null,
+     "attempts": 1,
+     "judge": {
+      "meaning": 5,
+      "natural": 5,
+      "urban": 5,
+      "note": "ok"
+     }
+    },
+    {
+     "id": 44,
+     "out": "Ek <0>packfile</0> object compactness aur network protocols par transport ki ease ke liye alag-alag objects ko ek <1>zlib</1>-compressed bundle mein collect karta hai.",
+     "error": null,
+     "attempts": 1,
+     "judge": {
+      "meaning": 5,
+      "natural": 4,
+      "urban": 4,
+      "note": "Phrasing 'transport ki ease' is slightly literal."
+     }
+    },
+    {
+     "id": 45,
+     "out": "<0/>, jo ek external URL se git repository ko <1>clones</1>, yani duplicate karta hai.",
+     "error": null,
+     "attempts": 1,
+     "judge": {
+      "meaning": 5,
+      "natural": 5,
+      "urban": 5,
+      "note": "ok"
+     }
+    },
+    {
+     "id": 46,
+     "out": "Git database ka har woh object jiskareference nahi diya gaya hai, use garbage collection command ka use karke ya automatically clean up kiya ja sakta hai. Ek object kisi dusre object ya ek explicit reference dwara referenced ho sakta hai. Git mein alag-alag types ke references hote hain. References ko create, move, aur delete karne ke commands alag-alag hote hain. <0/> sabhi references ko list karta hai. Kuch types yeh hain:",
+     "error": null,
+     "attempts": 1,
+     "judge": {
+      "meaning": 5,
+      "natural": 4,
+      "urban": 4,
+      "note": "Typo 'jiskareference' missing space."
+     }
+    },
+    {
+     "id": 47,
+     "out": "Go-git pure <1>Go</1> mein likhi gayi Git ki ek <0>open-source</0> implementation hai. Iska use abhi projects ko back karne ke liye Git code repositories ke ek <2>SQL</2> interface ke roop mein aur Git ke liye <3>encryption</3> provide karne ke liye kiya ja raha hai.",
+     "error": null,
+     "attempts": 1,
+     "judge": {
+      "meaning": 5,
+      "natural": 5,
+      "urban": 5,
+      "note": "ok"
+     }
+    },
+    {
+     "id": 48,
+     "out": "<0>Phabricator</0>, Facebook ka ek spin-off hai. Kyunki Facebook main roop se <1>Mercurial</1> use karta hai, isliye Git support utna prominent nahi hai.",
+     "error": null,
+     "attempts": 1,
+     "judge": {
+      "meaning": 5,
+      "natural": 5,
+      "urban": 5,
+      "note": "ok"
+     }
+    },
+    {
+     "id": 49,
+     "out": "<0>Eclipse Foundation</0> ne apni annual community survey mein report kiya ki <1>as of May</1><2/><3>2014</3><4/>, Git sabse zyada use kiya jane wala source-code management tool hai, jisme 42.9% professional software developers ne report kiya ki woh Git ko apna primary source-control system use karte hain, jabki 2013 mein yeh 36.3% aur 2012 mein 32% tha; ya agar <5>GitHub</5> ke use ko exclude karke Git responses dekhein toh: 2014 mein 33.3%, 2013 mein 30.3%, 2012 mein 27.6% aur 2011 mein 12.8% tha. Open-source directory <6>Open Hub</6> ne bhi open-source projects ke beech aisi hi growth report ki hai.",
+     "error": null,
+     "attempts": 1,
+     "judge": {
+      "meaning": 5,
+      "natural": 5,
+      "urban": 5,
+      "note": "ok"
+     }
+    },
+    {
+     "id": 50,
+     "out": "Local repo create karne ki command, <0>git init</0>, <1>master</1> naam ki ek branch create karti hai. Aksar ise changes merge karne ke liye integration branch ke taur par use kiya jata hai. Kuch tools, jaise GitHub aur GitLab, iske bajaye <2>main</2> naam ki default branch create karte hain; <3>Git will start using </3><4>main</4><5> from the 3.0 release, expected by the end of 2026</5>. Kyunki default upstream remote ka naam <6>origin</6> hota hai, isliye default remote branch <7>origin/master</7> hoti hai. Iske alawa, users branches add aur delete kar sakte hain aur integrate karne ke liye koi bhi branch chun sakte hain.",
+     "error": null,
+     "attempts": 1,
+     "judge": {
+      "meaning": 5,
+      "natural": 5,
+      "urban": 5,
+      "note": "ok"
+     }
+    },
+    {
+     "id": 51,
+     "out": "Corruption ke khilaf, chahe woh accidental ho ya malicious, bahut strong safeguards include karein.",
+     "error": null,
+     "attempts": 1,
+     "judge": {
+      "meaning": 5,
+      "natural": 5,
+      "urban": 5,
+      "note": "ok"
+     }
+    },
+    {
+     "id": 52,
+     "out": "\"Global information tracker\": aap acche mood mein hain, aur yeh aapke liye sach mein kaam karta hai. Farishte gaate hain, aur achanak room mein roshni bhar jati hai.",
+     "error": null,
+     "attempts": 1,
+     "judge": {
+      "meaning": 5,
+      "natural": 5,
+      "urban": 5,
+      "note": "ok"
+     }
+    },
+    {
+     "id": 53,
+     "out": "Is initial design approach se, Git ne ek traditional SCM se expect kiye jaane wale sabhi features develop kar liye hain, jisme features zaroorat ke mutabiq banaye gaye, aur phir time ke sath refine aur extend kiye gaye.",
+     "error": null,
+     "attempts": 1,
+     "judge": {
+      "meaning": 5,
+      "natural": 5,
+      "urban": 5,
+      "note": "ok"
+     }
+    },
+    {
+     "id": 54,
+     "out": "Web-based repository browsing ke liye, Git ke sath gitweb bhi aata hai, jo HTTP par repository contents dekhne ke liye ek CGI-based interface hai.",
+     "error": null,
+     "attempts": 1,
+     "judge": {
+      "meaning": 5,
+      "natural": 5,
+      "urban": 5,
+      "note": "ok"
+     }
+    },
+    {
+     "id": 55,
+     "out": "Official GUI ke alawa, bahut se third-party interfaces bhi exist karte hain jo Git ke sath distribute hone wale official GUI jaise hi features provide karte hain.",
+     "error": null,
+     "attempts": 1,
+     "judge": {
+      "meaning": 5,
+      "natural": 5,
+      "urban": 5,
+      "note": "ok"
+     }
+    },
+    {
+     "id": 56,
+     "out": "Components ko aksar kisi interaction ki wajah se screen par kya hai yeh change karne ki zaroorat padti hai. Form mein type karne par input field update honi chahiye, image carousel par “next” click karne par display ho rahi image change honi chahiye, “buy” click karne par product shopping cart mein jana chahiye. Components ko cheezein “remember” rakhne ki zaroorat hoti hai: current input value, current image, shopping cart. React mein, is tarah ki component-specific memory ko <0>state</0> kehte hain.",
+     "error": null,
+     "attempts": 1,
+     "judge": {
+      "meaning": 5,
+      "natural": 5,
+      "urban": 5,
+      "note": "ok"
+     }
+    },
+    {
+     "id": 57,
+     "out": "<0/> event handler ek local variable, <1/> ko update kar raha hai. Lekin do cheezein us change ko visible hone se rokti hain:",
+     "error": null,
+     "attempts": 1,
+     "judge": {
+      "meaning": 5,
+      "natural": 5,
+      "urban": 5,
+      "note": "ok"
+     }
+    },
+    {
+     "id": 58,
+     "out": "React ko component ko new data ke sath render (re-rendering) karne ke liye <0>Trigger</0> karein.",
+     "error": null,
+     "attempts": 1,
+     "judge": {
+      "meaning": 5,
+      "natural": 5,
+      "urban": 5,
+      "note": "ok"
+     }
+    },
+    {
+     "id": 59,
+     "out": "State variable add karne ke liye, file ke top par React se <0/> import karein:",
+     "error": null,
+     "attempts": 1,
+     "judge": {
+      "meaning": 5,
+      "natural": 5,
+      "urban": 5,
+      "note": "ok"
+     }
+    },
+    {
+     "id": 60,
+     "out": "<0>Hooks</0> aisi special functions hain jo sirf tabhi available hoti hain jab React <1>rendering</1> kar raha ho (jiske bare mein hum next page par aur detail mein baat karenge). Yeh aapko alag-alag React features mein “hook into” karne deti hain.",
+     "error": null,
+     "attempts": 1
+    },
+    {
+     "id": 61,
+     "out": "Jab aap <0><1/></0> call karte hain, toh aap React ko bata rahe hain ki aap chahte hain ki yeh component kuch yaad rakhe:",
+     "error": null,
+     "attempts": 1
+    },
+    {
+     "id": 62,
+     "out": "Har baar jab aapka component render hota hai, <0/> aapko do values wala ek array deta hai:",
+     "error": null,
+     "attempts": 1
+    },
+    {
+     "id": 63,
+     "out": "<0>Aapka component pehli baar render hota hai.</0> Kyunki aapne <1/> ko <2/> mein <3/> ki initial value ke roop mein pass kiya hai, yeh <4/> return karega. React yaad rakhta hai ki <5/> latest state value hai.",
+     "error": null,
+     "attempts": 1
+    },
+    {
+     "id": 64,
+     "out": "Aap ek component mein apni pasand ke kayi types ke aur kayi state variables rakh sakte hain. Is component mein do state variables hain, ek number <0/> aur ek boolean <1/> jo “Show details” click karne par toggle hota hai:",
+     "error": null,
+     "attempts": 1
+    },
+    {
+     "id": 65,
+     "out": "State screen par component instance ke liye local hoti hai. Dusre shabdon mein, <0>agar aap wahi component do baar render karein, toh har copy ka bilkul alag state hoga!</0> Unmein se ek ko badalne par dusre par koi asar nahi padega.",
+     "error": null,
+     "attempts": 1
+    },
+    {
+     "id": 66,
+     "out": "Yeh bhi dhyan dein ki <0/> component ko <1/> state ke baare mein kuch nahi “pata” hota, aur na hi yeh pata hota hai ki koi state hai bhi ya nahi. Props ke ulte, <2>state us component ke liye poori tarah private hoti hai jo ise declare karta hai.</2> Parent component ise badal nahi sakta. Isse aap kisi bhi component mein state add kar sakte hain ya baaki components ko bina asar dale ise hata sakte hain.",
+     "error": null,
+     "attempts": 1
+    },
+    {
+     "id": 67,
+     "out": "Hooks special functions hote hain jo <0/> se shuru hote hain. Yeh aapko state jaise React features ko “hook into” karne dete hain.",
+     "error": null,
+     "attempts": 1
+    },
+    {
+     "id": 68,
+     "out": "Component ko naye data ke saath update karne ke liye, do cheezein honi zaroori hain:",
+     "error": null,
+     "attempts": 1
+    },
+    {
+     "id": 69,
+     "out": "State unhi features mein se ek hai, lekin aap baad mein baaki Hooks se bhi milenge.",
+     "error": null,
+     "attempts": 1
+    },
+    {
+     "id": 70,
+     "out": "State variable ka use tab karein jab component ko renders ke beech kuch information “yaad” rakhne ki zaroorat ho.",
+     "error": null,
+     "attempts": 1
+    },
+    {
+     "id": 71,
+     "out": "State component ke liye private hoti hai. Agar aap ise do jagah render karein, toh har copy ko apna alag state milta hai.",
+     "error": null,
+     "attempts": 1
+    },
+    {
+     "id": 72,
+     "out": "Jab aap aakhri sculpture par “Next” dabate hain, toh code crash ho jata hai. Crash ko rokne ke liye logic theek karein. Aap event handler mein extra logic add karke ya jab action possible na ho tab button ko disable karke aisa kar sakte hain.",
+     "error": null,
+     "attempts": 1
+    },
+    {
+     "id": 73,
+     "out": "Abhi tak error messages ka zikr sirf kiya gaya hai, lekin agar aapne examples try kiye hain toh aapne shayad kuch dekhe honge. (Kam se kam) do tarah ke alag-alag errors hote hain: <0>syntax errors</0> aur <1>exceptions</1>.",
+     "error": null,
+     "attempts": 1
+    },
+    {
+     "id": 74,
+     "out": "Chahe statement ya expression syntactically sahi ho, execute karne ki koshish karne par yeh error de sakta hai. Execution ke dauran detect hone wale errors ko <0>exceptions</0> kaha jata hai aur yeh unconditional taur par fatal nahi hote: aap jald hi seekhenge ki Python programs mein inhein kaise handle kiya jata hai. Halanki, zyadatar exceptions ko programs handle nahi karte, aur iska natija waisa error message hota hai jaisa yahan dikhaya gaya hai:",
+     "error": null,
+     "attempts": 1
+    },
+    {
+     "id": 75,
+     "out": "Agar koi exception nahi hota hai, toh <0>except clause</0> skip ho jata hai aur <1><2/></1> statement ka execution khatam ho jata hai.",
+     "error": null,
+     "attempts": 1
+    },
+    {
+     "id": 76,
+     "out": "Ek <0><1/></0> clause mein ek class un exceptions se match karti hai jo khud us class ke ya uski derived classes ke instances hote hain (lekin iske ulta nahi — ek derived class list karne wala <2>except clause</2> apni base classes ke instances se match nahi karta). Misal ke taur par, niche diya gaya code us order mein B, C, D print karega:",
+     "error": null,
+     "attempts": 1
+    },
+    {
+     "id": 77,
+     "out": "<0>except clause</0> exception name ke baad ek variable specify kar sakta hai. Yeh variable us exception instance se juda hota hai jiske paas aam taur par ek <1/> attribute hota hai jo arguments ko store karta hai. Suvidha ke liye, builtin exception types <2><3/></2> ko define karte hain taaki <4/> ko explicitly access kiye bina sabhi arguments print kiye ja sakein.",
+     "error": null,
+     "attempts": 1
+    },
+    {
+     "id": 78,
+     "out": "<0><1/></0> ko handle karne ka sabse common pattern yeh hai ki exception ko print ya log karein aur phir se raise karein (jisse caller bhi exception ko handle kar sake):",
+     "error": null,
+     "attempts": 1
+    },
+    {
+     "id": 79,
+     "out": "<0><1/></0> statement programmer ko koi specified exception force karne ki permission deta hai. Jaise ki:",
+     "error": null,
+     "attempts": 1
+    },
+    {
+     "id": 80,
+     "out": "Agar kisi <0><1/></0> section ke andar koi unhandled exception aati hai, toh jo exception handle ho rahi hai woh uske saath attach ho jayegi aur error message mein include hogi:",
+     "error": null,
+     "attempts": 1
+    },
+    {
+     "id": 81,
+     "out": "<0><1/></0> statement mein ek aur optional clause hota hai jo aise clean-up actions define karne ke liye hota hai jo har haalat mein execute hone chahiyein. Jaise ki:",
+     "error": null,
+     "attempts": 1
+    },
+    {
+     "id": 82,
+     "out": "Agar <0/> clause ek <1><2/></1>, <3><4/></3> ya <5><6/></5> statement execute karta hai, toh exceptions phir se raise nahi hoti hain. Yeh confuse kar sakta hai aur isliye isko discourage kiya jata hai. Version 3.14 se compiler iske liye ek <7><8/></7> emit karta hai (dekhein <9/><10><11>PEP 765</11></10>).",
+     "error": null,
+     "attempts": 1
+    },
+    {
+     "id": 83,
+     "out": "Jaise ki aap dekh sakte hain, <0><1/></0> clause har haalat mein execute hota hai. Do strings ko divide karne se jo <2><3/></2> raise hoti hai, woh <4><5/></4> clause dwara handle nahi hoti aur isliye <6/> clause execute hone ke baad phir se raise ho jati hai.",
+     "error": null,
+     "attempts": 1
+    },
+    {
+     "id": 84,
+     "out": "Kuch aisi situations hoti hain jahan hue kayi exceptions ko report karna zaroori hota hai. Yeh aksar concurrency frameworks mein hota hai, jab kayi tasks parallel mein fail ho sakte hain, lekin kuch aur use cases bhi hain jahan pehli exception raise karne ke bajaye execution jari rakhna aur kayi errors collect karna behtar hota hai.",
+     "error": null,
+     "attempts": 1
+    },
+    {
+     "id": 85,
+     "out": "Syntax errors, jinko parsing errors bhi kehte hain, shayad sabse common tarah ke errors hain jo aapko Python seekhte waqt aate hain:",
+     "error": null,
+     "attempts": 1
+    },
+    {
+     "id": 86,
+     "out": "Error message ka pehla bhaag us context ko dikhata hai jahan exception aayi thi, stack traceback ke roop mein. Aam taur par ismein source lines ki stack traceback hoti hai; halanki, yeh standard input se read ki gayi lines ko display nahi karega.",
+     "error": null,
+     "attempts": 1
+    },
+    {
+     "id": 87,
+     "out": "Exception classes aisi define ki ja sakti hain jo koi bhi dusri class ki tarah kaam karein, lekin unko aam taur par simple rakha jata hai, aur aksar unmein kuch hi attributes hote hain jisse error ki jankari handlers dwara nikaali ja sake.",
+     "error": null,
+     "attempts": 1
+    },
+    {
+     "id": 88,
+     "out": "Kayi standard modules apni khud ki exceptions define karte hain taaki unke functions mein aane wale errors ko report kiya ja sake.",
+     "error": null,
+     "attempts": 1
+    },
+    {
+     "id": 89,
+     "out": "Dhyan dein ki exception group mein nested exceptions instances honi chahiyein, types nahi. Iska karan yeh hai ki practice mein exceptions aam taur par woh hongi jo pehle hi program dwara raise aur catch ki ja chuki hain, niche diye gaye pattern ke anusaar:",
+     "error": null,
+     "attempts": 1
+    },
+    {
+     "id": 90,
+     "out": "Apna password <1>reset</1> karne ke liye <0>yahan</0> click karein.",
+     "error": null,
+     "attempts": 1
+    },
+    {
+     "id": 91,
+     "out": "Shuru karne se pehle <0/> run karein.<1/>Iska kharcha Rs 1,499 hai.",
+     "error": null,
+     "attempts": 1
+    },
+    {
+     "id": 92,
+     "out": "Koi issue open karne se pehle https://example.com/docs par <0>documentation</0> padhein.",
+     "error": null,
+     "attempts": 1
+    },
+    {
+     "id": 93,
+     "out": "Aap kisi bhi samay apni subscription <0>Account settings</0> page se cancel kar sakte hain.",
+     "error": null,
+     "attempts": 1
+    },
+    {
+     "id": 94,
+     "out": "Agar aapka order 7 working days ke andar nahi pahuncha hai toh humein support@example.com par email karein.",
+     "error": null,
+     "attempts": 1
+    },
+    {
+     "id": 95,
+     "out": "Yeh offer 31 March 2027 tak valid hai aur Rs 499 se upar ke orders par lagu hota hai.",
+     "error": null,
+     "attempts": 1
+    },
+    {
+     "id": 96,
+     "out": "Aapka free trial 3 din mein khatam ho raha hai. Sabhi features ka access banaye rakhne ke liye <0>abhi upgrade karein</0>.",
+     "error": null,
+     "attempts": 1
+    },
+    {
+     "id": 97,
+     "out": "Save karne ke liye <0/> + <1/> press karein, ya aur shortcuts ke liye www.example.org/help visit karein.",
+     "error": null,
+     "attempts": 1
+    },
+    {
+     "id": 98,
+     "out": "Hum aapka payment verify nahi kar paaye. Kripya <0>dubara koshish karein</0> ya ek <1>alag card</1> ka upyog karein.",
+     "error": null,
+     "attempts": 1
+    },
+    {
+     "id": 99,
+     "out": "Yeh setting majority users ke liye <0>recommended nahi hai</0> kyunki yeh <1>automatic updates <2>disable</2></1> kar deti hai.",
+     "error": null,
+     "attempts": 1
+    }
+   ]
+  },
+  {
+   "name": "groq:qwen/qwen3.8-27b",
+   "seconds": 73.353,
+   "rows": [
+    {
+     "id": 0,
+     "out": "",
+     "error": "no reply",
+     "attempts": 0
+    },
+    {
+     "id": 1,
+     "out": "",
+     "error": "no reply",
+     "attempts": 0
+    },
+    {
+     "id": 2,
+     "out": "",
+     "error": "no reply",
+     "attempts": 0
+    },
+    {
+     "id": 3,
+     "out": "",
+     "error": "no reply",
+     "attempts": 0
+    },
+    {
+     "id": 4,
+     "out": "",
+     "error": "no reply",
+     "attempts": 0
+    },
+    {
+     "id": 5,
+     "out": "",
+     "error": "no reply",
+     "attempts": 0
+    },
+    {
+     "id": 6,
+     "out": "",
+     "error": "no reply",
+     "attempts": 0
+    },
+    {
+     "id": 7,
+     "out": "",
+     "error": "no reply",
+     "attempts": 0
+    },
+    {
+     "id": 8,
+     "out": "",
+     "error": "no reply",
+     "attempts": 0
+    },
+    {
+     "id": 9,
+     "out": "",
+     "error": "no reply",
+     "attempts": 0
+    },
+    {
+     "id": 10,
+     "out": "",
+     "error": "no reply",
+     "attempts": 0
+    },
+    {
+     "id": 11,
+     "out": "",
+     "error": "no reply",
+     "attempts": 0
+    },
+    {
+     "id": 12,
+     "out": "",
+     "error": "no reply",
+     "attempts": 0
+    },
+    {
+     "id": 13,
+     "out": "",
+     "error": "no reply",
+     "attempts": 0
+    },
+    {
+     "id": 14,
+     "out": "",
+     "error": "no reply",
+     "attempts": 0
+    },
+    {
+     "id": 15,
+     "out": "",
+     "error": "no reply",
+     "attempts": 0
+    },
+    {
+     "id": 16,
+     "out": "",
+     "error": "no reply",
+     "attempts": 0
+    },
+    {
+     "id": 17,
+     "out": "HTTP <0><1/></0> <2>client error response</2> status code ka matlab hai ki client ne ek specific time mein bahut saare requests bheje hain. Client ko requests ki rate slow karne ke liye yeh mechanism aam taur par \"<3>rate limiting</3>\" kehlata hai.",
+     "error": null,
+     "attempts": 1
+    },
+    {
+     "id": 18,
+     "out": "Is response mein ek <0><1/></0> header include ho sakta hai, jo indicate karta hai ki client ko dobara request bhejne se pehle kitna wait karna chahiye.",
+     "error": null,
+     "attempts": 1
+    },
+    {
+     "id": 19,
+     "out": "Rate limiting ke implementations vary karte hain; restrictions server-wide ho sakti hain ya per resource. Aam taur par, rate-limiting restrictions client ke IP par based hoti hain, lekin agar requests authenticated hain ya mein <0>cookie</0> hai, toh yeh specific users ya authorized applications ke liye bhi ho sakti hain.",
+     "error": null,
+     "attempts": 1
+    },
+    {
+     "id": 20,
+     "out": "Is example mein, jab client per minute ke set threshold se zyada requests karta hai, tab server-wide rate limiting active hota hai. Ek 429 response return hota hai, jismein ek <0><1/></0> header hota hai jo indicate karta hai ki is client ke liye requests 3600 seconds (60 minutes) baad dobara allowed hongi:",
+     "error": null,
+     "attempts": 1
+    },
+    {
+     "id": 21,
+     "out": "Neeche diya gaya request ek misconfigured client dwara loop mein baar-baar bheja ja raha hai:",
+     "error": null,
+     "attempts": 1
+    },
+    {
+     "id": 22,
+     "out": "Ek <0>HTTP cookie</0> (jise <1>web cookie</1>, <2>Internet cookie</2>, <3>browser cookie</3>, ya bas <4>cookie</4> bhi kehte hain) ek chhota sa <5>data</5> block hai jo ek <6>web server</6> dwara banaya jata hai jab ek <7>user</7> kisi <9>website</9> par <8>browsing</8> kar raha hota hai, aur yeh user ke <10>web browser</10> dwara user ke computer ya kisi aur device par place kiya jata hai. Cookies us device par place ki jati hain jisse website access ki jati hai, aur ek session ke dauran user ke device par ek se zyada cookies place ho sakti hain.",
+     "error": null,
+     "attempts": 1
+    },
+    {
+     "id": 23,
+     "out": "RFC 2965 ne ek <0/> <1>header field</1> add kiya, jise informally \"RFC 2965-style cookies\" kehlane laga, jo original <2/> header field se alag tha jise \"Netscape-style cookies\" kehlata tha. <3/> ka use kam hi hota tha, aur ise April 2011 mein RFC 6265 mein <4>deprecated</4> kar diya gaya, jo real world mein use hone wale cookies ke liye ek definitive specification thi. Koi bhi modern browser <5/> header field ko recognize nahi karta.",
+     "error": null,
+     "attempts": 1
+    },
+    {
+     "id": 24,
+     "out": "Chrome, Firefox, aur Edge ne Same-site cookies ko support shuru kiya. Rollout ka key point yeh hai ki existing cookies, jinme SameSite attribute define nahi hai, ko kaise treat kiya jaye. Chrome un existing cookies ko aise treat kar raha tha jaise SameSite=None ho, isse saari websites/applications pehle ki tarah hi chalti rehti hain. Google ne Chrome 80 mein (jo February 2020 mein release hone wala tha) default ko <0/> change karne ka plan banaya tha, lekin third-party/cross-site cookies par depend karne wali applications/websites ke breakage ke potential aur <1>COVID-19</1> ki circumstances ki wajah se, Google ne yeh change Chrome 84 tak postpone kar diya.",
+     "error": null,
+     "attempts": 1
+    },
+    {
+     "id": 25,
+     "out": "Kyunki session cookies mein sirf ek unique session identifier hota hai, isse yeh possible hota hai ki ek website har user ke baare mein virtually limitless personal information save kar sake—website ko yeh restrictions nahi milti ki ek cookie kitni badi ho sakti hai. Session cookies page load times ko improve karne mein bhi madad karti hain, kyunki session cookie mein information ki quantity chhoti hoti hai aur iske liye kam bandwidth chahiye hota hai.",
+     "error": null,
+     "attempts": 1
+    },
+    {
+     "id": 26,
+     "out": "Ek example ke taur par, browser <0/> website ke homepage ke liye apna pehla HTTP request bhejta hai:",
+     "error": null,
+     "attempts": 1
+    },
+    {
+     "id": 27,
+     "out": "",
+     "error": "no reply",
+     "attempts": 0
+    },
+    {
+     "id": 28,
+     "out": "",
+     "error": "no reply",
+     "attempts": 0
+    },
+    {
+     "id": 29,
+     "out": "",
+     "error": "no reply",
+     "attempts": 0
+    },
+    {
+     "id": 30,
+     "out": "",
+     "error": "no reply",
+     "attempts": 0
+    },
+    {
+     "id": 31,
+     "out": "",
+     "error": "no reply",
+     "attempts": 0
+    },
+    {
+     "id": 32,
+     "out": "",
+     "error": "no reply",
+     "attempts": 0
+    },
+    {
+     "id": 33,
+     "out": "",
+     "error": "no reply",
+     "attempts": 0
+    },
+    {
+     "id": 34,
+     "out": "",
+     "error": "no reply",
+     "attempts": 0
+    },
+    {
+     "id": 35,
+     "out": "",
+     "error": "no reply",
+     "attempts": 0
+    },
+    {
+     "id": 36,
+     "out": "",
+     "error": "no reply",
+     "attempts": 0
+    },
+    {
+     "id": 37,
+     "out": "",
+     "error": "no reply",
+     "attempts": 0
+    },
+    {
+     "id": 38,
+     "out": "",
+     "error": "no reply",
+     "attempts": 0
+    },
+    {
+     "id": 39,
+     "out": "",
+     "error": "no reply",
+     "attempts": 0
+    },
+    {
+     "id": 40,
+     "out": "",
+     "error": "no reply",
+     "attempts": 0
+    },
+    {
+     "id": 41,
+     "out": "",
+     "error": "no reply",
+     "attempts": 0
+    },
+    {
+     "id": 42,
+     "out": "",
+     "error": "no reply",
+     "attempts": 0
+    },
+    {
+     "id": 43,
+     "out": "",
+     "error": "no reply",
+     "attempts": 0
+    },
+    {
+     "id": 44,
+     "out": "",
+     "error": "no reply",
+     "attempts": 0
+    },
+    {
+     "id": 45,
+     "out": "",
+     "error": "no reply",
+     "attempts": 0
+    },
+    {
+     "id": 46,
+     "out": "",
+     "error": "no reply",
+     "attempts": 0
+    },
+    {
+     "id": 47,
+     "out": "",
+     "error": "no reply",
+     "attempts": 0
+    },
+    {
+     "id": 48,
+     "out": "",
+     "error": "no reply",
+     "attempts": 0
+    },
+    {
+     "id": 49,
+     "out": "<0>Eclipse Foundation</0> ne apne annual community survey mein report kiya ki <1>May</1><2/><3>2014</3><4/>, tak Git sabse zyada istemal kiya jane wala source-code management tool tha. Professional software developers mein se 42.9% ne kaha ki wo Git ko apna primary source-control system use karte hain, jo 2013 mein 36.3% aur 2012 mein 32% tha. Agar <5>GitHub</5> ke istemal ko chhod kar sirf Git ke responses dekhe jayein, toh 2014 mein 33.3%, 2013 mein 30.3%, 2012 mein 27.6% aur 2011 mein 12.8% tha. Open-source directory <6>Open Hub</6> ne bhi open-source projects mein similar uptake report kiya hai.",
+     "error": null,
+     "attempts": 1
+    },
+    {
+     "id": 50,
+     "out": "Local repo banane ke liye command, <0>git init</0>, ek <1>master</1> naam ka branch create karta hai. Aksar ise integration branch ke roop mein use kiya jata hai jisme changes merge kiye jate hain. Kuch tools, jaise GitHub aur GitLab, <2>main</2> naam ka default branch create karte hain; <3>Git 3.0 release se </3><4>main</4><5> use karna shuru karega, jo 2026 ke end tak expected hai</5>. Kyunki default upstream remote ka naam <6>origin</6> hota hai, isliye default remote branch <7>origin/master</7> hoti hai. Saath hi, users branches add aur delete kar sakte hain aur integrate karne ke liye koi bhi branch choose kar sakte hain.",
+     "error": null,
+     "attempts": 1
+    },
+    {
+     "id": 51,
+     "out": "Corruption ke khilaf bahut strong safeguards shamil karein, chahe wo accidental ho ya malicious.",
+     "error": null,
+     "attempts": 1
+    },
+    {
+     "id": 52,
+     "out": "\"Global information tracker\": aap achhi mood mein hain, aur ye aapke liye actually kaam kar raha hai. Angels gaana gaate hain, aur ek light achanak se kamre mein bhar jati hai.",
+     "error": null,
+     "attempts": 1
+    },
+    {
+     "id": 53,
+     "out": "Is initial design approach se, Git ne traditional SCM se expected poori feature set develop kar li hai, jahan features mostly zaroorat ke hisaab se banaye gaye, aur time ke saath refine aur extend kiye gaye.",
+     "error": null,
+     "attempts": 1
+    },
+    {
+     "id": 54,
+     "out": "Web-based repository browsing ke liye, Git ke saath gitweb bhi ship kiya jata hai, jo ek CGI-based interface hai jo HTTP ke through repository contents dekhne ke liye use hota hai.",
+     "error": null,
+     "attempts": 1
+    },
+    {
+     "id": 55,
+     "out": "Official GUI ke alawa, kai third-party interfaces bhi hain jo Git ke saath distributed official GUI jaisi features provide karte hain.",
+     "error": null,
+     "attempts": 1
+    },
+    {
+     "id": 56,
+     "out": "Components aksar interaction ke result ke roop mein screen par jo hai use change karne ki zaroorat hoti hai. Form mein typing karne par input field update hona chahiye, image carousel par “next” click karne par dikhayi gayi image change honi chahiye, aur “buy” click karne par product shopping cart mein add hona chahiye. Components ko cheezein “remember” karni hoti hain: current input value, current image, aur shopping cart. React mein, is type ki component-specific memory ko <0>state</0> kaha jata hai.",
+     "error": null,
+     "attempts": 1
+    },
+    {
+     "id": 57,
+     "out": "<0/> event handler ek local variable, <1/>, ko update kar raha hai. Lekin do cheezein hain jo is change ko visible hone se rokti hain:",
+     "error": null,
+     "attempts": 1
+    },
+    {
+     "id": 58,
+     "out": "<0>Trigger</0> karein taaki React component ko new data ke saath render kare (re-rendering).",
+     "error": null,
+     "attempts": 1
+    },
+    {
+     "id": 59,
+     "out": "State variable add karne ke liye, file ke top par React se <0/> import karein:",
+     "error": null,
+     "attempts": 1,
+     "judge": {
+      "meaning": 5,
+      "natural": 5,
+      "urban": 5,
+      "note": "ok"
+     }
+    },
+    {
+     "id": 60,
+     "out": "<0>Hooks</0> special functions hain jo tabhi available hote hain jab React <1>rendering</1> kar raha hota hai (jiske baare mein hum agle page par detail mein baat karenge). Ye aapko alag-alag React features mein “hook into” karne dete hain.",
+     "error": null,
+     "attempts": 1,
+     "judge": {
+      "meaning": 5,
+      "natural": 5,
+      "urban": 5,
+      "note": "ok"
+     }
+    },
+    {
+     "id": 61,
+     "out": "Jab aap <0><1/></0> call karte hain, toh aap React ko ye batate hain ki aap chahte hain ki ye component kuch yaad rakhe:",
+     "error": null,
+     "attempts": 1,
+     "judge": {
+      "meaning": 5,
+      "natural": 5,
+      "urban": 5,
+      "note": "ok"
+     }
+    },
+    {
+     "id": 62,
+     "out": "Har baar jab aapka component render hota hai, <0/> aapko ek array deta hai jisme do values hoti hain:",
+     "error": null,
+     "attempts": 1,
+     "judge": {
+      "meaning": 5,
+      "natural": 5,
+      "urban": 5,
+      "note": "ok"
+     }
+    },
+    {
+     "id": 63,
+     "out": "",
+     "error": "no reply",
+     "attempts": 0
+    },
+    {
+     "id": 64,
+     "out": "",
+     "error": "no reply",
+     "attempts": 0
+    },
+    {
+     "id": 65,
+     "out": "",
+     "error": "no reply",
+     "attempts": 0
+    },
+    {
+     "id": 66,
+     "out": "",
+     "error": "no reply",
+     "attempts": 0
+    },
+    {
+     "id": 67,
+     "out": "",
+     "error": "no reply",
+     "attempts": 0
+    },
+    {
+     "id": 68,
+     "out": "",
+     "error": "no reply",
+     "attempts": 0
+    },
+    {
+     "id": 69,
+     "out": "",
+     "error": "no reply",
+     "attempts": 0
+    },
+    {
+     "id": 70,
+     "out": "",
+     "error": "no reply",
+     "attempts": 0
+    },
+    {
+     "id": 71,
+     "out": "",
+     "error": "no reply",
+     "attempts": 0
+    },
+    {
+     "id": 72,
+     "out": "",
+     "error": "no reply",
+     "attempts": 0
+    },
+    {
+     "id": 73,
+     "out": "",
+     "error": "no reply",
+     "attempts": 0
+    },
+    {
+     "id": 74,
+     "out": "",
+     "error": "no reply",
+     "attempts": 0
+    },
+    {
+     "id": 75,
+     "out": "",
+     "error": "no reply",
+     "attempts": 0
+    },
+    {
+     "id": 76,
+     "out": "",
+     "error": "no reply",
+     "attempts": 0
+    },
+    {
+     "id": 77,
+     "out": "",
+     "error": "no reply",
+     "attempts": 0
+    },
+    {
+     "id": 78,
+     "out": "",
+     "error": "no reply",
+     "attempts": 0
+    },
+    {
+     "id": 79,
+     "out": "",
+     "error": "no reply",
+     "attempts": 0
+    },
+    {
+     "id": 80,
+     "out": "",
+     "error": "no reply",
+     "attempts": 0
+    },
+    {
+     "id": 81,
+     "out": "",
+     "error": "no reply",
+     "attempts": 0
+    },
+    {
+     "id": 82,
+     "out": "",
+     "error": "no reply",
+     "attempts": 0
+    },
+    {
+     "id": 83,
+     "out": "",
+     "error": "no reply",
+     "attempts": 0
+    },
+    {
+     "id": 84,
+     "out": "",
+     "error": "no reply",
+     "attempts": 0
+    },
+    {
+     "id": 85,
+     "out": "",
+     "error": "no reply",
+     "attempts": 0
+    },
+    {
+     "id": 86,
+     "out": "",
+     "error": "no reply",
+     "attempts": 0
+    },
+    {
+     "id": 87,
+     "out": "",
+     "error": "no reply",
+     "attempts": 0
+    },
+    {
+     "id": 88,
+     "out": "",
+     "error": "no reply",
+     "attempts": 0
+    },
+    {
+     "id": 89,
+     "out": "",
+     "error": "no reply",
+     "attempts": 0
+    },
+    {
+     "id": 90,
+     "out": "",
+     "error": "no reply",
+     "attempts": 0
+    },
+    {
+     "id": 91,
+     "out": "",
+     "error": "no reply",
+     "attempts": 0
+    },
+    {
+     "id": 92,
+     "out": "",
+     "error": "no reply",
+     "attempts": 0
+    },
+    {
+     "id": 93,
+     "out": "",
+     "error": "no reply",
+     "attempts": 0
+    },
+    {
+     "id": 94,
+     "out": "",
+     "error": "no reply",
+     "attempts": 0
+    },
+    {
+     "id": 95,
+     "out": "",
+     "error": "no reply",
+     "attempts": 0
+    },
+    {
+     "id": 96,
+     "out": "",
+     "error": "no reply",
+     "attempts": 0
+    },
+    {
+     "id": 97,
+     "out": "",
+     "error": "no reply",
+     "attempts": 0
+    },
+    {
+     "id": 98,
+     "out": "",
+     "error": "no reply",
+     "attempts": 0
+    },
+    {
+     "id": 99,
+     "out": "",
+     "error": "no reply",
+     "attempts": 0
+    }
+   ]
+  }
+ ]
+}

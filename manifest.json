@@ -1,0 +1,55 @@
+{
+  "manifest_version": 3,
+  "name": "Hinglish Reader",
+  "version": "0.2.0",
+  "description": "Translate the current page into Roman-script Hinglish, keeping the page intact.",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "storage",
+    "unlimitedStorage",
+    "contextMenus"
+  ],
+  "host_permissions": [
+    "https://generativelanguage.googleapis.com/*",
+    "https://api.groq.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js",
+    "scripts": [
+      "lib.js",
+      "background.js"
+    ]
+  },
+  "action": {
+    "default_title": "Translate to Hinglish (click again to undo)",
+    "default_icon": {
+      "16": "icons/16.png",
+      "48": "icons/48.png",
+      "128": "icons/128.png"
+    }
+  },
+  "commands": {
+    "_execute_action": {
+      "suggested_key": {
+        "default": "Alt+Shift+H"
+      }
+    }
+  },
+  "options_page": "options.html",
+  "optional_host_permissions": [
+    "https://*/*",
+    "http://*/*"
+  ],
+  "icons": {
+    "16": "icons/16.png",
+    "48": "icons/48.png",
+    "128": "icons/128.png"
+  },
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "hinglish-reader@local",
+      "strict_min_version": "128.0"
+    }
+  }
+}

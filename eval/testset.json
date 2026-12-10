@@ -1,0 +1,810 @@
+[
+ {
+  "id": 0,
+  "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Loops_and_iteration",
+  "tags": [
+   "link"
+  ],
+  "text": "Loops offer a quick and easy way to do something repeatedly. This chapter of the <0>JavaScript Guide</0> introduces the different iteration statements available to JavaScript."
+ },
+ {
+  "id": 1,
+  "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Loops_and_iteration",
+  "tags": [
+   "code"
+  ],
+  "text": "The initializing expression <0/>, if any, is executed. This expression usually initializes one or more loop counters, but the syntax allows an expression of any degree of complexity. This expression can also declare variables."
+ },
+ {
+  "id": 2,
+  "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Loops_and_iteration",
+  "tags": [
+   "code",
+   "link"
+  ],
+  "text": "In the example below, the function contains a <0/> statement that counts the number of selected options in a scrolling list (a <1><2/></1> element that allows multiple selections)."
+ },
+ {
+  "id": 3,
+  "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Loops_and_iteration",
+  "tags": [
+   "code"
+  ],
+  "text": "<0/> is always executed once before the condition is checked. (To execute multiple statements, use a block statement (<1/>) to group those statements.)"
+ },
+ {
+  "id": 4,
+  "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Loops_and_iteration",
+  "tags": [
+   "code"
+  ],
+  "text": "If the <0/> becomes <1/>, <2/> within the loop stops executing and control passes to the statement following the loop."
+ },
+ {
+  "id": 5,
+  "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Loops_and_iteration",
+  "tags": [
+   "code"
+  ],
+  "text": "With each iteration, the loop increments <0/> and adds that value to <1/>. Therefore, <2/> and <3/> take on the following values:"
+ },
+ {
+  "id": 6,
+  "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Loops_and_iteration",
+  "tags": [
+   "link",
+   "code"
+  ],
+  "text": "A <0><1/></0> provides a statement with an identifier that lets you refer to it elsewhere in your program. For example, you can use a label to identify a loop, and then use the <2/> or <3/> statements to indicate whether a program should interrupt the loop or continue its execution."
+ },
+ {
+  "id": 7,
+  "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Loops_and_iteration",
+  "tags": [
+   "code"
+  ],
+  "text": "When you use <0/> without a label, it terminates the innermost enclosing <1/>, <2/>, <3/>, or <4/> immediately and transfers control to the following statement."
+ },
+ {
+  "id": 8,
+  "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Loops_and_iteration",
+  "tags": [
+   "link",
+   "code"
+  ],
+  "text": "The <0><1/></0> statement can be used to restart a <2/>, <3/>, <4/>, or <5/> statement."
+ },
+ {
+  "id": 9,
+  "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Loops_and_iteration",
+  "tags": [
+   "code"
+  ],
+  "text": "The following example shows a <0/> loop with a <1/> statement that executes when the value of <2/> is <3/>. Thus, <4/> takes on the values <5/>, <6/>, <7/>, and <8/>."
+ },
+ {
+  "id": 10,
+  "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Loops_and_iteration",
+  "tags": [
+   "code"
+  ],
+  "text": "If <0/> had a label of <1/>, the program would continue at the top of the <2/> statement."
+ },
+ {
+  "id": 11,
+  "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Loops_and_iteration",
+  "tags": [
+   "link",
+   "code"
+  ],
+  "text": "Therefore, it is better to use a traditional <0><1/></0> loop with a numeric index when iterating over arrays, because the <2/> statement iterates over user-defined properties in addition to the array elements, if you modify the Array object (such as adding custom properties or methods)."
+ },
+ {
+  "id": 12,
+  "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Loops_and_iteration",
+  "tags": [],
+  "text": "There are many different kinds of loops, but they all essentially do the same thing: they repeat an action some number of times. (Note that it's possible that number could be zero!)"
+ },
+ {
+  "id": 13,
+  "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Loops_and_iteration",
+  "tags": [],
+  "text": "The various loop mechanisms offer different ways to determine the start and end points of the loop. There are various situations that are more easily served by one type of loop over the others."
+ },
+ {
+  "id": 14,
+  "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Loops_and_iteration",
+  "tags": [],
+  "text": "The syntax of the labeled statement looks like the following:"
+ },
+ {
+  "id": 15,
+  "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Loops_and_iteration",
+  "tags": [],
+  "text": "The second form of the syntax terminates the specified enclosing labeled statement."
+ },
+ {
+  "id": 16,
+  "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Loops_and_iteration",
+  "tags": [],
+  "text": "The following function takes as its argument an object and the object's name. It then iterates over all the object's properties and returns a string that lists the property names and their values."
+ },
+ {
+  "id": 17,
+  "source": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status/429",
+  "tags": [
+   "format",
+   "code",
+   "link"
+  ],
+  "text": "The HTTP <0><1/></0> <2>client error response</2> status code indicates the client has sent too many requests in a given amount of time. This mechanism of asking the client to slow down the rate of requests is commonly called \"<3>rate limiting</3>\"."
+ },
+ {
+  "id": 18,
+  "source": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status/429",
+  "tags": [
+   "link",
+   "code"
+  ],
+  "text": "A <0><1/></0> header may be included to this response to indicate how long a client should wait before making the request again."
+ },
+ {
+  "id": 19,
+  "source": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status/429",
+  "tags": [
+   "link"
+  ],
+  "text": "Implementations of rate limiting vary; restrictions may be server-wide or per resource. Typically, rate-limiting restrictions are based on a client's IP but can be specific to users or authorized applications if requests are authenticated or contain a <0>cookie</0>."
+ },
+ {
+  "id": 20,
+  "source": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status/429",
+  "tags": [
+   "link",
+   "code",
+   "number"
+  ],
+  "text": "In this example, server-wide rate limiting is active when a client exceeds a set threshold of requests per minute. A 429 response is returned with a <0><1/></0> header that indicates requests will be allowed for this client again after 3600 seconds (60 minutes):"
+ },
+ {
+  "id": 21,
+  "source": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status/429",
+  "tags": [],
+  "text": "The following request is being sent repeatedly in a loop by a client that is misconfigured:"
+ },
+ {
+  "id": 22,
+  "source": "https://en.wikipedia.org/wiki/HTTP_cookie",
+  "tags": [
+   "format",
+   "link",
+   "long"
+  ],
+  "text": "An <0>HTTP cookie</0> (also called <1>web cookie</1>, <2>Internet cookie</2>, <3>browser cookie</3>, or simply <4>cookie</4>) is a small block of <5>data</5> created by a <6>web server</6> while a <7>user</7> is <8>browsing</8> a <9>website</9> and placed on the user's computer or other device by the user's <10>web browser</10>. Cookies are placed on the device used to access a website, and more than one cookie may be placed on a user's device during a session."
+ },
+ {
+  "id": 23,
+  "source": "https://en.wikipedia.org/wiki/HTTP_cookie",
+  "tags": [
+   "code",
+   "link",
+   "number",
+   "long"
+  ],
+  "text": "RFC 2965 added a <0/> <1>header field</1>, which informally came to be called \"RFC 2965-style cookies\" as opposed to the original <2/> header field which was called \"Netscape-style cookies\". <3/> was seldom used, however, and was <4>deprecated</4> in RFC 6265 in April 2011 which was written as a definitive specification for cookies as used in the real world. No modern browser recognizes the <5/> header field."
+ },
+ {
+  "id": 24,
+  "source": "https://en.wikipedia.org/wiki/HTTP_cookie",
+  "tags": [
+   "code",
+   "link",
+   "number",
+   "long"
+  ],
+  "text": "Chrome, Firefox, and Edge started to support Same-site cookies. The key of rollout is the treatment of existing cookies without the SameSite attribute defined, Chrome has been treating those existing cookies as if SameSite=None, this would let all website/applications run as before. Google intended to change that default to <0/> in Chrome 80 planned to be released in February 2020, but due to potential for breakage of those applications/websites that rely on third-party/cross-site cookies and <1>COVID-19</1> circumstances, Google postponed this change to Chrome 84."
+ },
+ {
+  "id": 25,
+  "source": "https://en.wikipedia.org/wiki/HTTP_cookie",
+  "tags": [
+   "long"
+  ],
+  "text": "Because session cookies only contain a unique session identifier, this makes the amount of personal information that a website can save about each user virtually limitless—the website is not limited to restrictions concerning how large a cookie can be. Session cookies also help to improve page load times, since the amount of information in a session cookie is small and requires little bandwidth."
+ },
+ {
+  "id": 26,
+  "source": "https://en.wikipedia.org/wiki/HTTP_cookie",
+  "tags": [
+   "code"
+  ],
+  "text": "As an example, the browser sends its first HTTP request for the homepage of the <0/> website:"
+ },
+ {
+  "id": 27,
+  "source": "https://en.wikipedia.org/wiki/HTTP_cookie",
+  "tags": [
+   "long"
+  ],
+  "text": "In addition to a name and value, cookies can also have one or more attributes. Browsers do not include cookie attributes in requests to the server—they only send the cookie's name and value. Cookie attributes are used by browsers to determine when to delete a cookie, block a cookie or whether to send a cookie to the server."
+ },
+ {
+  "id": 28,
+  "source": "https://en.wikipedia.org/wiki/HTTP_cookie",
+  "tags": [
+   "code"
+  ],
+  "text": "The <0/> and <1/> attributes do not have associated values. Rather, the presence of just their attribute names indicates that their behaviors should be enabled."
+ },
+ {
+  "id": 29,
+  "source": "https://en.wikipedia.org/wiki/HTTP_cookie",
+  "tags": [
+   "link",
+   "number",
+   "long"
+  ],
+  "text": "Third-party cookies can be blocked by most browsers to increase privacy and reduce tracking by advertising and tracking companies without negatively affecting the user's web experience on all sites. Some sites operate 'cookie walls', which make access to a site conditional on allowing cookies either technically in a browser, through pressing 'accept', or both. In 2020, the <0>European Data Protection Board</0>, composed of all EU data protection regulators, stated that cookie walls were illegal."
+ },
+ {
+  "id": 30,
+  "source": "https://en.wikipedia.org/wiki/HTTP_cookie",
+  "tags": [
+   "code"
+  ],
+  "text": "As an example, an attacker may post a message on <0/> with the following link:"
+ },
+ {
+  "id": 31,
+  "source": "https://en.wikipedia.org/wiki/HTTP_cookie",
+  "tags": [
+   "link"
+  ],
+  "text": "Likewise, cookies do not differentiate between multiple users who share the same <0>user account</0>, computer, and browser."
+ },
+ {
+  "id": 32,
+  "source": "https://en.wikipedia.org/wiki/HTTP_cookie",
+  "tags": [
+   "long"
+  ],
+  "text": "This approach presents two advantages from the point of view of the tracker. First, having the tracking information placed in the HTTP request body rather than in the URL means it will not be noticed by the average user. Second, the session information is not copied when the user copies the URL (to bookmark the page or send it via email, for example)."
+ },
+ {
+  "id": 33,
+  "source": "https://en.wikipedia.org/wiki/HTTP_cookie",
+  "tags": [
+   "code",
+   "long"
+  ],
+  "text": "For example, a website could serve a JavaScript file with code that sets a unique identifier for the user (for example, <0/>). After the user's initial visit, every time the user accesses the page, this file will be loaded from the cache instead of downloaded from the server. Thus, its content will never change."
+ },
+ {
+  "id": 34,
+  "source": "https://en.wikipedia.org/wiki/HTTP_cookie",
+  "tags": [],
+  "text": "From this point on, the cookie will automatically be sent by the browser to the server every time a new page from the site is requested. The server not only sends the page as usual but also stores the URL of the requested page, the date/time of the request, and the cookie in a log file."
+ },
+ {
+  "id": 35,
+  "source": "https://en.wikipedia.org/wiki/HTTP_cookie",
+  "tags": [],
+  "text": "Most modern browsers support cookies and allow the user to disable them. The following are common options:"
+ },
+ {
+  "id": 36,
+  "source": "https://en.wikipedia.org/wiki/HTTP_cookie",
+  "tags": [],
+  "text": "In order for consent to be freely given, access to services and functionalities must not be made conditional on the consent of a user to the storing of information, or gaining of access to information already stored, in the terminal equipment of a user (so called cookie walls)."
+ },
+ {
+  "id": 37,
+  "source": "https://en.wikipedia.org/wiki/HTTP_cookie",
+  "tags": [],
+  "text": "Cross-site scripting: a cookie that should be only exchanged between a server and a client is sent to another party."
+ },
+ {
+  "id": 38,
+  "source": "https://en.wikipedia.org/wiki/HTTP_cookie",
+  "tags": [],
+  "text": "Some of the operations that can be done using cookies can also be done using other mechanisms."
+ },
+ {
+  "id": 39,
+  "source": "https://en.wikipedia.org/wiki/Git",
+  "tags": [
+   "link"
+  ],
+  "text": "Design goals of Git include speed, <0>data integrity</0>, and support for <1>distributed</1>, <2>non-linear</2> workflows—thousands of parallel <3>branches</3> running on different computers."
+ },
+ {
+  "id": 40,
+  "source": "https://en.wikipedia.org/wiki/Git",
+  "tags": [
+   "link",
+   "number",
+   "long"
+  ],
+  "text": "The development of Git began on 3 April 2005. Torvalds announced the project on 6 April and became <0>self-hosting</0> the next day. The first merge of multiple branches took place on 18 April. Torvalds achieved his performance goals; on 29 April, the nascent Git was benchmarked recording patches to the Linux kernel tree at a rate of 6.7 patches per second. On 16 June, Git managed the kernel 2.6.12 release."
+ },
+ {
+  "id": 41,
+  "source": "https://en.wikipedia.org/wiki/Git",
+  "tags": [
+   "link",
+   "long"
+  ],
+  "text": "Repositories can be published via <0>Hypertext Transfer Protocol Secure</0> (HTTPS), <1>Hypertext Transfer Protocol</1> (HTTP), <2>File Transfer Protocol</2> (FTP), or a Git protocol over either a plain socket or <3>Secure Shell</3> (ssh). Git also has a CVS server emulation, which enables the use of existing CVS clients and IDE plugins to access Git repositories. <4>Subversion</4> repositories can be used directly with git-svn."
+ },
+ {
+  "id": 42,
+  "source": "https://en.wikipedia.org/wiki/Git",
+  "tags": [
+   "long"
+  ],
+  "text": "It is slightly more costly to examine the change history of one file than the whole project. To obtain a history of changes affecting a given file, Git must walk the global history and then determine whether each change modified that file. This method of examining history does, however, let Git produce with equal efficiency a single history showing the changes to an arbitrary set of files. For example, a subdirectory of the source tree plus an associated global header file is a very common case."
+ },
+ {
+  "id": 43,
+  "source": "https://en.wikipedia.org/wiki/Git",
+  "tags": [
+   "link",
+   "format"
+  ],
+  "text": "Git has two <0>data structures</0>: a mutable <1>index</1> (also called <2>stage</2> or <3>cache</3>) that caches information about the <4>working directory</4> and the next revision to be committed; and an <5>object database</5> that stores immutable objects."
+ },
+ {
+  "id": 44,
+  "source": "https://en.wikipedia.org/wiki/Git",
+  "tags": [
+   "format",
+   "link"
+  ],
+  "text": "A <0>packfile</0> object collects various other objects into a <1>zlib</1>-compressed bundle for compactness and ease of transport over network protocols."
+ },
+ {
+  "id": 45,
+  "source": "https://en.wikipedia.org/wiki/Git",
+  "tags": [
+   "code",
+   "format"
+  ],
+  "text": "<0/>, which <1>clones</1>, or duplicates, a git repository from an external URL."
+ },
+ {
+  "id": 46,
+  "source": "https://en.wikipedia.org/wiki/Git",
+  "tags": [
+   "code",
+   "long"
+  ],
+  "text": "Every object in the Git database that is not referred to may be cleaned up by using a garbage collection command or automatically. An object may be referenced by another object or an explicit reference. Git has different types of references. The commands to create, move, and delete references vary. <0/> lists all references. Some types are:"
+ },
+ {
+  "id": 47,
+  "source": "https://en.wikipedia.org/wiki/Git",
+  "tags": [
+   "link"
+  ],
+  "text": "Go-git is an <0>open-source</0> implementation of Git written in pure <1>Go</1>. It is currently used for backing projects as a <2>SQL</2> interface for Git code repositories and providing <3>encryption</3> for Git."
+ },
+ {
+  "id": 48,
+  "source": "https://en.wikipedia.org/wiki/Git",
+  "tags": [
+   "link"
+  ],
+  "text": "<0>Phabricator</0>, a spin-off from Facebook. As Facebook primarily uses <1>Mercurial</1>, Git support is not as prominent."
+ },
+ {
+  "id": 49,
+  "source": "https://en.wikipedia.org/wiki/Git",
+  "tags": [
+   "link",
+   "format",
+   "number",
+   "long"
+  ],
+  "text": "The <0>Eclipse Foundation</0> reported in its annual community survey that <1>as of May</1><2/><3>2014</3><4/>, Git was the most widely used source-code management tool, with 42.9% of professional software developers reporting that they use Git as their primary source-control system compared with 36.3% in 2013, 32% in 2012; or for Git responses excluding use of <5>GitHub</5>: 33.3% in 2014, 30.3% in 2013, 27.6% in 2012 and 12.8% in 2011. Open-source directory <6>Open Hub</6> reported a similar uptake among open-source projects."
+ },
+ {
+  "id": 50,
+  "source": "https://en.wikipedia.org/wiki/Git",
+  "tags": [
+   "format",
+   "number",
+   "long"
+  ],
+  "text": "The command to create a local repo, <0>git init</0>, creates a branch named <1>master</1>. Often it is used as the integration branch for merging changes into. Some tools, such as GitHub and GitLab, create a default branch named <2>main</2> instead; <3>Git will start using </3><4>main</4><5> from the 3.0 release, expected by the end of 2026</5>. Since the default upstream remote is named <6>origin</6>, the default remote branch is <7>origin/master</7>. Also, users can add and delete branches and choose any branch for integrating."
+ },
+ {
+  "id": 51,
+  "source": "https://en.wikipedia.org/wiki/Git",
+  "tags": [],
+  "text": "Include very strong safeguards against corruption, either accidental or malicious."
+ },
+ {
+  "id": 52,
+  "source": "https://en.wikipedia.org/wiki/Git",
+  "tags": [],
+  "text": "\"Global information tracker\": you're in a good mood, and it actually works for you. Angels sing, and a light suddenly fills the room."
+ },
+ {
+  "id": 53,
+  "source": "https://en.wikipedia.org/wiki/Git",
+  "tags": [],
+  "text": "From this initial design approach, Git has developed the full set of features expected of a traditional SCM, with features mostly being created as needed, then refined and extended over time."
+ },
+ {
+  "id": 54,
+  "source": "https://en.wikipedia.org/wiki/Git",
+  "tags": [],
+  "text": "For Web-based repository browsing, Git is also shipped with gitweb, a CGI-based interface for viewing repository contents over HTTP."
+ },
+ {
+  "id": 55,
+  "source": "https://en.wikipedia.org/wiki/Git",
+  "tags": [],
+  "text": "In addition to the official GUI, many third-party interfaces exist that provide similar features to the official GUI distributed with Git."
+ },
+ {
+  "id": 56,
+  "source": "https://react.dev/learn/state-a-components-memory",
+  "tags": [
+   "format",
+   "long"
+  ],
+  "text": "Components often need to change what’s on the screen as a result of an interaction. Typing into the form should update the input field, clicking “next” on an image carousel should change which image is displayed, clicking “buy” should put a product in the shopping cart. Components need to “remember” things: the current input value, the current image, the shopping cart. In React, this kind of component-specific memory is called <0>state</0>."
+ },
+ {
+  "id": 57,
+  "source": "https://react.dev/learn/state-a-components-memory",
+  "tags": [
+   "code"
+  ],
+  "text": "The <0/> event handler is updating a local variable, <1/>. But two things prevent that change from being visible:"
+ },
+ {
+  "id": 58,
+  "source": "https://react.dev/learn/state-a-components-memory",
+  "tags": [
+   "format"
+  ],
+  "text": "<0>Trigger</0> React to render the component with new data (re-rendering)."
+ },
+ {
+  "id": 59,
+  "source": "https://react.dev/learn/state-a-components-memory",
+  "tags": [
+   "code"
+  ],
+  "text": "To add a state variable, import <0/> from React at the top of the file:"
+ },
+ {
+  "id": 60,
+  "source": "https://react.dev/learn/state-a-components-memory",
+  "tags": [
+   "format",
+   "link"
+  ],
+  "text": "<0>Hooks</0> are special functions that are only available while React is <1>rendering</1> (which we’ll get into in more detail on the next page). They let you “hook into” different React features."
+ },
+ {
+  "id": 61,
+  "source": "https://react.dev/learn/state-a-components-memory",
+  "tags": [
+   "link",
+   "code"
+  ],
+  "text": "When you call <0><1/></0>, you are telling React that you want this component to remember something:"
+ },
+ {
+  "id": 62,
+  "source": "https://react.dev/learn/state-a-components-memory",
+  "tags": [
+   "code"
+  ],
+  "text": "Every time your component renders, <0/> gives you an array containing two values:"
+ },
+ {
+  "id": 63,
+  "source": "https://react.dev/learn/state-a-components-memory",
+  "tags": [
+   "format",
+   "code"
+  ],
+  "text": "<0>Your component renders the first time.</0> Because you passed <1/> to <2/> as the initial value for <3/>, it will return <4/>. React remembers <5/> is the latest state value."
+ },
+ {
+  "id": 64,
+  "source": "https://react.dev/learn/state-a-components-memory",
+  "tags": [
+   "code"
+  ],
+  "text": "You can have as many state variables of as many types as you like in one component. This component has two state variables, a number <0/> and a boolean <1/> that’s toggled when you click “Show details”:"
+ },
+ {
+  "id": 65,
+  "source": "https://react.dev/learn/state-a-components-memory",
+  "tags": [
+   "format"
+  ],
+  "text": "State is local to a component instance on the screen. In other words, <0>if you render the same component twice, each copy will have completely isolated state!</0> Changing one of them will not affect the other."
+ },
+ {
+  "id": 66,
+  "source": "https://react.dev/learn/state-a-components-memory",
+  "tags": [
+   "code",
+   "format",
+   "long"
+  ],
+  "text": "Also notice how the <0/> component doesn’t “know” anything about the <1/> state or even whether it has any. Unlike props, <2>state is fully private to the component declaring it.</2> The parent component can’t change it. This lets you add state to any component or remove it without impacting the rest of the components."
+ },
+ {
+  "id": 67,
+  "source": "https://react.dev/learn/state-a-components-memory",
+  "tags": [
+   "code"
+  ],
+  "text": "Hooks are special functions that start with <0/>. They let you “hook into” React features like state."
+ },
+ {
+  "id": 68,
+  "source": "https://react.dev/learn/state-a-components-memory",
+  "tags": [],
+  "text": "To update a component with new data, two things need to happen:"
+ },
+ {
+  "id": 69,
+  "source": "https://react.dev/learn/state-a-components-memory",
+  "tags": [],
+  "text": "State is just one of those features, but you will meet the other Hooks later."
+ },
+ {
+  "id": 70,
+  "source": "https://react.dev/learn/state-a-components-memory",
+  "tags": [],
+  "text": "Use a state variable when a component needs to “remember” some information between renders."
+ },
+ {
+  "id": 71,
+  "source": "https://react.dev/learn/state-a-components-memory",
+  "tags": [],
+  "text": "State is private to the component. If you render it in two places, each copy gets its own state."
+ },
+ {
+  "id": 72,
+  "source": "https://react.dev/learn/state-a-components-memory",
+  "tags": [],
+  "text": "When you press “Next” on the last sculpture, the code crashes. Fix the logic to prevent the crash. You may do this by adding extra logic to event handler or by disabling the button when the action is not possible."
+ },
+ {
+  "id": 73,
+  "source": "https://docs.python.org/3/tutorial/errors.html",
+  "tags": [
+   "format"
+  ],
+  "text": "Until now error messages haven’t been more than mentioned, but if you have tried out the examples you have probably seen some. There are (at least) two distinguishable kinds of errors: <0>syntax errors</0> and <1>exceptions</1>."
+ },
+ {
+  "id": 74,
+  "source": "https://docs.python.org/3/tutorial/errors.html",
+  "tags": [
+   "format",
+   "long"
+  ],
+  "text": "Even if a statement or expression is syntactically correct, it may cause an error when an attempt is made to execute it. Errors detected during execution are called <0>exceptions</0> and are not unconditionally fatal: you will soon learn how to handle them in Python programs. Most exceptions are not handled by programs, however, and result in error messages as shown here:"
+ },
+ {
+  "id": 75,
+  "source": "https://docs.python.org/3/tutorial/errors.html",
+  "tags": [
+   "format",
+   "link",
+   "code"
+  ],
+  "text": "If no exception occurs, the <0>except clause</0> is skipped and execution of the <1><2/></1> statement is finished."
+ },
+ {
+  "id": 76,
+  "source": "https://docs.python.org/3/tutorial/errors.html",
+  "tags": [
+   "link",
+   "code",
+   "format"
+  ],
+  "text": "A class in an <0><1/></0> clause matches exceptions which are instances of the class itself or one of its derived classes (but not the other way around — an <2>except clause</2> listing a derived class does not match instances of its base classes). For example, the following code will print B, C, D in that order:"
+ },
+ {
+  "id": 77,
+  "source": "https://docs.python.org/3/tutorial/errors.html",
+  "tags": [
+   "format",
+   "code",
+   "link"
+  ],
+  "text": "The <0>except clause</0> may specify a variable after the exception name. The variable is bound to the exception instance which typically has an <1/> attribute that stores the arguments. For convenience, builtin exception types define <2><3/></2> to print all the arguments without explicitly accessing <4/>."
+ },
+ {
+  "id": 78,
+  "source": "https://docs.python.org/3/tutorial/errors.html",
+  "tags": [
+   "link",
+   "code"
+  ],
+  "text": "The most common pattern for handling <0><1/></0> is to print or log the exception and then re-raise it (allowing a caller to handle the exception as well):"
+ },
+ {
+  "id": 79,
+  "source": "https://docs.python.org/3/tutorial/errors.html",
+  "tags": [
+   "link",
+   "code"
+  ],
+  "text": "The <0><1/></0> statement allows the programmer to force a specified exception to occur. For example:"
+ },
+ {
+  "id": 80,
+  "source": "https://docs.python.org/3/tutorial/errors.html",
+  "tags": [
+   "link",
+   "code"
+  ],
+  "text": "If an unhandled exception occurs inside an <0><1/></0> section, it will have the exception being handled attached to it and included in the error message:"
+ },
+ {
+  "id": 81,
+  "source": "https://docs.python.org/3/tutorial/errors.html",
+  "tags": [
+   "link",
+   "code"
+  ],
+  "text": "The <0><1/></0> statement has another optional clause which is intended to define clean-up actions that must be executed under all circumstances. For example:"
+ },
+ {
+  "id": 82,
+  "source": "https://docs.python.org/3/tutorial/errors.html",
+  "tags": [
+   "code",
+   "link",
+   "format",
+   "number"
+  ],
+  "text": "If the <0/> clause executes a <1><2/></1>, <3><4/></3> or <5><6/></5> statement, exceptions are not re-raised. This can be confusing and is therefore discouraged. From version 3.14 the compiler emits a <7><8/></7> for it (see <9/><10><11>PEP 765</11></10>)."
+ },
+ {
+  "id": 83,
+  "source": "https://docs.python.org/3/tutorial/errors.html",
+  "tags": [
+   "link",
+   "code"
+  ],
+  "text": "As you can see, the <0><1/></0> clause is executed in any event. The <2><3/></2> raised by dividing two strings is not handled by the <4><5/></4> clause and therefore re-raised after the <6/> clause has been executed."
+ },
+ {
+  "id": 84,
+  "source": "https://docs.python.org/3/tutorial/errors.html",
+  "tags": [
+   "long"
+  ],
+  "text": "There are situations where it is necessary to report several exceptions that have occurred. This is often the case in concurrency frameworks, when several tasks may have failed in parallel, but there are also other use cases where it is desirable to continue execution and collect multiple errors rather than raise the first exception."
+ },
+ {
+  "id": 85,
+  "source": "https://docs.python.org/3/tutorial/errors.html",
+  "tags": [],
+  "text": "Syntax errors, also known as parsing errors, are perhaps the most common kind of complaint you get while you are still learning Python:"
+ },
+ {
+  "id": 86,
+  "source": "https://docs.python.org/3/tutorial/errors.html",
+  "tags": [],
+  "text": "The preceding part of the error message shows the context where the exception occurred, in the form of a stack traceback. In general it contains a stack traceback listing source lines; however, it will not display lines read from standard input."
+ },
+ {
+  "id": 87,
+  "source": "https://docs.python.org/3/tutorial/errors.html",
+  "tags": [],
+  "text": "Exception classes can be defined which do anything any other class can do, but are usually kept simple, often only offering a number of attributes that allow information about the error to be extracted by handlers for the exception."
+ },
+ {
+  "id": 88,
+  "source": "https://docs.python.org/3/tutorial/errors.html",
+  "tags": [],
+  "text": "Many standard modules define their own exceptions to report errors that may occur in functions they define."
+ },
+ {
+  "id": 89,
+  "source": "https://docs.python.org/3/tutorial/errors.html",
+  "tags": [],
+  "text": "Note that the exceptions nested in an exception group must be instances, not types. This is because in practice the exceptions would typically be ones that have already been raised and caught by the program, along the following pattern:"
+ },
+ {
+  "id": 90,
+  "source": "hand-written edge case",
+  "tags": [
+   "link",
+   "format"
+  ],
+  "text": "Click <0>here</0> to <1>reset</1> your password."
+ },
+ {
+  "id": 91,
+  "source": "hand-written edge case",
+  "tags": [
+   "code",
+   "number"
+  ],
+  "text": "Run <0/> before you start.<1/>It costs Rs 1,499."
+ },
+ {
+  "id": 92,
+  "source": "hand-written edge case",
+  "tags": [
+   "link",
+   "url"
+  ],
+  "text": "Read the <0>documentation</0> at https://example.com/docs before opening an issue."
+ },
+ {
+  "id": 93,
+  "source": "hand-written edge case",
+  "tags": [
+   "link"
+  ],
+  "text": "You can cancel your subscription at any time from the <0>Account settings</0> page."
+ },
+ {
+  "id": 94,
+  "source": "hand-written edge case",
+  "tags": [
+   "url",
+   "number"
+  ],
+  "text": "Email us at support@example.com if your order has not arrived within 7 working days."
+ },
+ {
+  "id": 95,
+  "source": "hand-written edge case",
+  "tags": [
+   "number"
+  ],
+  "text": "The offer is valid until 31 March 2027 and applies to orders above Rs 499."
+ },
+ {
+  "id": 96,
+  "source": "hand-written edge case",
+  "tags": [
+   "link",
+   "number"
+  ],
+  "text": "Your free trial ends in 3 days. <0>Upgrade now</0> to keep access to all features."
+ },
+ {
+  "id": 97,
+  "source": "hand-written edge case",
+  "tags": [
+   "code",
+   "url"
+  ],
+  "text": "Press <0/> + <1/> to save, or visit www.example.org/help for more shortcuts."
+ },
+ {
+  "id": 98,
+  "source": "hand-written edge case",
+  "tags": [
+   "link"
+  ],
+  "text": "We could not verify your payment. Please <0>try again</0> or use a <1>different card</1>."
+ },
+ {
+  "id": 99,
+  "source": "hand-written edge case",
+  "tags": [
+   "format",
+   "link"
+  ],
+  "text": "This setting is <0>not recommended</0> for most users because it <1>disables <2>automatic updates</2></1>."
+ }
+]

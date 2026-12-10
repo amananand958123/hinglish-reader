@@ -1,0 +1,34 @@
+<!doctype html>
+<meta charset="utf-8">
+<p id="p1">Click <a href="/reset">here</a> to <b>reset</b> your password.</p>
+<p id="p2">Run <code>npm install</code> before you start.<br>It costs Rs 1,499.</p>
+<div id="d1">Intro text <p id="p3">Nested paragraph text.</p></div>
+<p id="p4" class="notranslate">Do not touch me.</p>
+<p id="p5">यह पहले से हिंदी है</p>
+<p id="p6">Broken reply here.</p>
+<p id="p7">Press <span style="display:inline-block">Save changes</span> when you are done.</p>
+<input id="i1" placeholder="Search the docs">
+<script>
+  // Fake model: fails its first call (API error), then reorders markers for p1,
+  // breaks markers for p6, and uppercases the rest with "ji" added.
+  // harness.html#fatal: every call fails like a bad API key; the page must stop after one call.
+  window.calls = [];
+  window.failFirst = true;
+  window.store = {};
+  window.chrome = {
+    runtime: { sendMessage: async (m) => {
+    calls.push(m);
+    // The cache lives in background.js now: fake its two messages.
+    if (m.type === 'cache-get') return Object.fromEntries(m.texts.filter((t) => t in store).map((t) => [t, store[t]]));
+    if (m.type === 'cache-set') return void Object.assign(store, m.entries);
+    if (m.type !== 'translate') return;
+    if (location.hash === '#fatal') return { error: '400 API key not valid (fake)', fatal: true };
+    if (failFirst) return (failFirst = false), { error: '503 overloaded (fake)' };
+    return { items: m.items.map(({ id, text }) => ({ id, text:
+      text.startsWith('Click') ? 'Password <1>reset</1> karne ke liye <0>yahan</0> click karein.'
+      : text.startsWith('Broken') ? 'missing markers <9>'
+      : text.replace(/[^<>]+(?=<|$)/g, (t) => t.toUpperCase()) + ' ji' })) };
+  } } };
+</script>
+<script src="lib.js"></script>
+<script src="content.js"></script>
